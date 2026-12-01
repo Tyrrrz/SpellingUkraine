@@ -9,8 +9,8 @@
     "format:check": "prettier . --check"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "prettier": "^3.9.10",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
     "prettier-plugin-organize-imports": "^4.3.0",
     "typescript": "^7.0.2"
   }
