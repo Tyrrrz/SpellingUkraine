@@ -14,8 +14,8 @@
     "twitter-api-v2": "^1.31.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "prettier": "^3.9.10",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
     "prettier-plugin-organize-imports": "^4.3.0",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
