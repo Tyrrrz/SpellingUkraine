@@ -14,11 +14,11 @@
     "twitter-api-v2": "^1.31.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "prettier": "^3.10.1",
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
     "prettier-plugin-organize-imports": "^4.3.0",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
